@@ -1,7 +1,7 @@
 # 📘 TeamApp Wiki
 
 ## 🏁 Overview
-- [README](../wiki/README)
+- [Home](../wiki/Home)
 - [Vision](../wiki/Vision)
 - [Timeline](../wiki/Timeline)
 
