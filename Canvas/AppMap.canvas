@@ -1,0 +1,34 @@
+{
+	"nodes":[
+		{"id":"d7c722348e755093","x":-140,"y":60,"width":690,"height":200,"color":"6","type":"group","label":"Features"},
+		{"id":"e9888058b9288493","x":260,"y":-320,"width":290,"height":300,"color":"4","type":"group","label":"Integrations"},
+		{"id":"663ac307b751cd66","x":-560,"y":-320,"width":290,"height":300,"color":"5","type":"group","label":"Front-end"},
+		{"id":"5b061ef18f20d16a","x":-140,"y":-320,"width":290,"height":300,"color":"2","type":"group","label":"Back-end"},
+		{"id":"90c03ae4b8763d8a","x":-120,"y":-300,"width":250,"height":60,"color":"2","type":"text","text":"Back-end"},
+		{"id":"9644640dfd322a86","x":-120,"y":-200,"width":250,"height":60,"color":"2","type":"text","text":"Authentication"},
+		{"id":"b07f8d9919268d77","x":-120,"y":-100,"width":250,"height":60,"color":"2","type":"text","text":"Database"},
+		{"id":"6fe046b06aaf2409","x":280,"y":-300,"width":250,"height":60,"color":"4","type":"text","text":"Discord"},
+		{"id":"a3b75c6f3fab77c4","x":280,"y":-200,"width":250,"height":60,"color":"4","type":"text","text":"Google Calendar"},
+		{"id":"c2dfe20090a9d93c","x":280,"y":-100,"width":250,"height":60,"color":"4","type":"text","text":"Webhooks"},
+		{"id":"966d7fe5c2838022","x":-540,"y":-300,"width":250,"height":60,"color":"5","type":"text","text":"Front-end"},
+		{"id":"6725ef6f794c0257","x":-540,"y":-100,"width":250,"height":60,"color":"5","type":"text","text":"Components"},
+		{"id":"26d857d795ae9934","x":280,"y":80,"width":250,"height":60,"color":"6","type":"text","text":"Team System"},
+		{"id":"c4ae44e425c6071c","x":280,"y":180,"width":250,"height":60,"color":"6","type":"text","text":"Roles & Permissions"},
+		{"id":"34615e8c51101001","x":-120,"y":80,"width":250,"height":60,"color":"6","type":"text","text":"Team Management"},
+		{"id":"3cc6247474b02f56","x":-120,"y":-480,"width":250,"height":60,"color":"1","type":"text","text":"App Map"},
+		{"id":"914ceb91107c16b3","x":-540,"y":-200,"width":250,"height":60,"color":"5","type":"text","text":"State Management"}
+	],
+	"edges":[
+		{"id":"283c0ecb0fc8b6fb","fromNode":"966d7fe5c2838022","fromSide":"right","toNode":"90c03ae4b8763d8a","toSide":"left"},
+		{"id":"338693250fbe3388","fromNode":"914ceb91107c16b3","fromSide":"right","toNode":"90c03ae4b8763d8a","toSide":"left"},
+		{"id":"cdb49bbb4e031ad6","fromNode":"6725ef6f794c0257","fromSide":"right","toNode":"90c03ae4b8763d8a","toSide":"left"},
+		{"id":"2172721a5377bff6","fromNode":"90c03ae4b8763d8a","fromSide":"bottom","toNode":"9644640dfd322a86","toSide":"top"},
+		{"id":"157824590ea08a72","fromNode":"9644640dfd322a86","fromSide":"bottom","toNode":"b07f8d9919268d77","toSide":"top"},
+		{"id":"9d232b0ba9b34c0a","fromNode":"b07f8d9919268d77","fromSide":"bottom","toNode":"34615e8c51101001","toSide":"top"},
+		{"id":"14c4fe02e3082f9e","fromNode":"90c03ae4b8763d8a","fromSide":"right","toNode":"6fe046b06aaf2409","toSide":"left"},
+		{"id":"e9239ebe3319ab3d","fromNode":"90c03ae4b8763d8a","fromSide":"right","toNode":"a3b75c6f3fab77c4","toSide":"left"},
+		{"id":"2bc3da25b8355a17","fromNode":"90c03ae4b8763d8a","fromSide":"right","toNode":"c2dfe20090a9d93c","toSide":"left"},
+		{"id":"7295681fefdb1e85","fromNode":"90c03ae4b8763d8a","fromSide":"right","toNode":"26d857d795ae9934","toSide":"left"},
+		{"id":"e0216389d240a76b","fromNode":"90c03ae4b8763d8a","fromSide":"right","toNode":"c4ae44e425c6071c","toSide":"left"}
+	]
+}

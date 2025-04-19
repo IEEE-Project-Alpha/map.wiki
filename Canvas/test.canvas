@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"overview","type":"text","x":0,"y":0,"width":450,"height":180,"text":"## Overview\n\nThe App Map provides a high-level visual representation of the application’s structure. It serves as a blueprint to help developers and stakeholders understand how different components of the app interact with each other."},
+		{"id":"frontend","type":"text","x":0,"y":220,"width":400,"height":180,"text":"**Frontend**:\n- **Pages**: All app pages, routing, and navigation.\n- **Components**: UI elements used across the app.\n- **State Management**: Handles auth, team, and preferences."},
+		{"id":"backend","type":"text","x":440,"y":220,"width":400,"height":180,"text":"**Backend**:\n- **API Endpoints**: Core frontend-backend interface.\n- **Database**: MongoDB schemas and models.\n- **Authentication**: Login, registration, and roles."},
+		{"id":"integrations","type":"text","x":880,"y":220,"width":400,"height":160,"text":"**Integrations**:\n- **Discord**: Real-time team updates.\n- **Google Calendar**: Event syncing.\n- **Webhooks**: Send real-time data to services."},
+		{"id":"team","type":"text","x":1320,"y":220,"width":400,"height":160,"text":"**Team Management**:\n- **Team System**: Create and manage teams.\n- **Roles & Permissions**: Define access and interactions."},
+		{"id":"example","type":"text","x":0,"y":440,"width":1000,"height":180,"text":"## Example Visualization\n\n- **Frontend** ↔ **Backend (API Endpoints)**\n- **User Authentication** ↔ **Roles & Permissions**\n- **Team Management** ↔ **Database (MongoDB schemas)**\n\nUse this map as a reference to maintain clarity as the project evolves."}
+	],
+	"edges":[
+		{"fromNode":"overview","toNode":"frontend","fromSide":"bottom","toSide":"top"},
+		{"fromNode":"frontend","toNode":"backend"},
+		{"fromNode":"backend","toNode":"integrations"},
+		{"fromNode":"backend","toNode":"team"},
+		{"fromNode":"team","toNode":"example"},
+		{"fromNode":"frontend","toNode":"example"},
+		{"fromNode":"overview","toNode":"example"}
+	]
+}

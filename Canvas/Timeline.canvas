@@ -1,0 +1,14 @@
+{
+	"nodes":[
+		{"id":"overview","type":"text","text":"## Overview\n\nThe Timeline outlines the development and release schedule for the IEEE Team Management app. It includes milestones, key features, and deadlines. This document will serve as a roadmap to track the project's progress and ensure timely delivery of all features.","x":0,"y":0,"width":400,"height":180},
+		{"id":"phase2","type":"text","text":"**Phase 2: Core Features (May 2025)**\n- Implement team creation and management features.\n- Set up the chat system with basic team and direct messaging.\n- Develop task management and task board features.","x":420,"y":220,"width":400,"height":180},
+		{"id":"phase3","type":"text","text":"**Phase 3: Integrations and Advanced Features (June 2025)**\n- Integrate Discord and Google Calendar APIs.\n- Implement points system and leaderboards.\n- Build notifications system and integrate real-time updates.","x":840,"y":220,"width":400,"height":180},
+		{"id":"phase4","type":"text","text":"**Phase 4: Admin Panel and Final Touches (July 2025)**\n- Implement admin panel with access control and analytics.\n- Conduct thorough testing (unit tests, integration tests).\n- Finalize the app and deploy to production.","x":1260,"y":220,"width":400,"height":180},
+		{"id":"phase5","type":"text","text":"**Phase 5: Post-launch Improvements (August 2025)**\n- Monitor user feedback and improve the app based on usage.\n- Add additional integrations and advanced features.","x":1680,"y":220,"width":400,"height":160},
+		{"id":"visual","type":"text","text":"## Visual Timeline\n\nThis timeline will be visualized as a Gantt chart with sections for Planning, Development, Testing, and Deployment. Each phase will have assigned tasks, deadlines, dependencies, and progress indicators.","x":0,"y":420,"width":800,"height":140},
+		{"id":"phase1","type":"text","text":"**Phase 1: Initial Setup (April 2025)**\n- Set up basic project structure with Docker and MongoDB integration.\n- Define basic user authentication and role management.","x":-20,"y":230,"width":400,"height":160}
+	],
+	"edges":[
+		{"fromNode":"overview","fromSide":"bottom","toNode":"visual","toSide":"top"}
+	]
+}
